@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.dashboardContainer {
+  width: 100vw;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #161625;
+  padding: 40px 80px;
+  font-family: Roboto;
+}
+.page-icon {
+  height: 50px;
+  width: 50px;
+  margin-right: 10px;
+}
+.page-headContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.icon-text {
+  color: #2cc6c6;
+  font-size: 25px;
+}
+.page-head-text {
+  color: #cbd5e1;
+}
+.coverageDiv {
+  margin-bottom: 50px;
+}
